@@ -16,6 +16,7 @@ import Skills from "@/components/home-9/Skills";
 import Testimonial from "@/components/home-9/Testimonial";
 import Tools from "@/components/home-9/Tools";
 import Social from "@/components/home-9/Social";
+import Link from "next/link";
 export const metadata = {
   title:
     "Persoanl Portfolio || Jano - Creative Multipurpose React NextJS Template",
